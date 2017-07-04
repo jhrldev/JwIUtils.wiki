@@ -1,0 +1,1 @@
+Stores description of signature of Java elements such as methods and fields.
