@@ -148,7 +148,7 @@ Only one element is read from `Supplier` and only when `next()` is called, for `
 
 ##### `Amount Supplied`
 
-Only `n` elements are readed from `Supplier` and only when `next()` is called, and for `ListIterator` all elements are cached, so `reverse-iteration` still possible. Call to `next()` immediatelly before `previous()` will return cached element instead of getting from `Supplier`.
+Only `n` elements are readed from `Supplier` and only when `next()` is called, and for `ListIterator` all elements are cached, so `reverse-iteration` still possible. Call to `next()` immediatelly after `previous()` will return cached element instead of getting from `Supplier`.
 
 ##### `Has Next Delegated Supplied`
 
