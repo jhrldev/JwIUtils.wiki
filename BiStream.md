@@ -30,6 +30,6 @@ Assert.assertEquals(4, collect.size());
 Assert.assertEquals("{D=500, B=150, A=100, C=90}", collect.toString());
 ```
 
-For default implementation (`WalkableNodeBiStream`) operations are evaluated eager. For `BiJavaStream` it depends, some operations are evaluated lazily because are delegate to `Stream`, other are evaluated eager because is implemented directly on `BiJavaStream`.
+For default implementation (`WalkableNodeBiStream`) operations are evaluated eager. For `BiJavaStream` it depends, some operations are evaluated lazily because are delegate to `Stream`, other are evaluated eager because is implemented directly in `BiJavaStream`.
 
 **Remember: Everything can change from 4.0.0 to 5.0.0, BiStream rewrite is on roadmap of 5.0.0**
