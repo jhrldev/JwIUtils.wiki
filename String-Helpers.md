@@ -34,7 +34,7 @@ Which produces for `Grabber[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]` with excluded indexe
 
 # JString
 
-Have you ever tried `GString` and `Kotlin string interpolation`? I tried to implement something like this features in Java, this was just for fun, but I decided to not remove this class.
+Have you ever tried `Groovy GString` or `Kotlin string interpolation`? I tried to implement something like this features in Java, this was just for fun, but I decided to not remove this class.
 
 Example:
 
