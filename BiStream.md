@@ -12,7 +12,7 @@ Rich iterator, which is used to walk from the start of a sequence to the end (no
 
 # BiStream
 
-BiStream is a stream designed to be used be Maps, this is not a truly stream, this is a helper stream which allow you to execute same operations as a `Stream` execute, but with special functions for maps (which receives and returns a pair instead of single element).
+BiStream is a stream designed to be used be Maps, this is not a truly stream, this is a helper class which allow you to execute same operations as a `Stream` execute, but with special functions for maps (which receives and returns a pair instead of single element).
 
 Examples:
 
