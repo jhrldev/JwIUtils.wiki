@@ -142,15 +142,15 @@ JwIUtils provides a set of utilities for `Iterator` which can be found in `Itera
 
 `IteratorUtil` also provides supplied iterators, there are 3 (three) types of supplied iterators (with variants for `Iterator` and `ListIterator`):
 
-##### `Single Supplied`
+##### **Single Supplied**
 
 Only one element is read from `Supplier` and only when `next()` is called, for `ListIterator`, the element is cached before first call to `next`.
 
-##### `Amount Supplied`
+##### **Amount Supplied**
 
 Only `n` elements are readed from `Supplier` and only when `next()` is called, and for `ListIterator` all elements are cached, so `reverse-iteration` still possible. Call to `next()` immediatelly after `previous()` will return cached element instead of getting from `Supplier`.
 
-##### `Has Next Delegated Supplied`
+##### **Has Next Delegated Supplied**
 
 Same as `Amount Supplied`, but instead of relying on a fixed `size`, this iterator relies on a `BooleanSupplier` which determines whether `Iterator` should continue iterating over supplied elements or not. Elements still cached for `reverse-iteration` through `ListIterator`.
 
