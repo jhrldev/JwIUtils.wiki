@@ -1,0 +1,1 @@
+Simple maps (which does not extends `Map`) of associated object keys to object values, Data classes also provides a set of utility methods. This was added to be used in [CodeAPI](https://github.com/JonathanxD/CodeAPI/) processing system.
