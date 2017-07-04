@@ -1,5 +1,3 @@
-# Annotations
-
 #### Generated
 Marker annotation of generated elements.
 
