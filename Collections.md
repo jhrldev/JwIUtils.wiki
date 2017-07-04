@@ -2,6 +2,68 @@
 
 `Collections3` provides a set of factory methods to create Java Mutable Lists with a predefined set of elements.
 
+# Special Collection
+
+JwIUtils provides some special collections:
+
+## SizedList
+
+A List which only allows a fixed amount of elements, this list also supports `subList` (using `DynamicSizedList`)
+
+## DynamicSizedList
+
+Same as sized list, but suports dynamic sizes, this is used in `subList` implementation to retain `limit` capability without breaking semantics (and wrapped list).
+
+## PredicateList
+
+One of most old features, the interface was introduced on `04/07/2016` (and was called `IPredicateList`) but the default implementation was introduced on `24/06/2016`.
+
+PredicateList is a type of list which only accepts elements that matches a `Predicate`, if you take a look inside the default implementation `PredicateArrayList` I sub-classed `ArrayList`, which actually is a thing which I avoid to do, and this is the main reason of deprecation.
+
+## StaticList
+
+Wow, this is old, exists since initial commit of project (on 17/02/2016), this class was deprecated recently, use **SizedList** instead.
+
+This version (`StaticList`) is an array based Sized List, this was deprecated because:
+
+- Is too old and is Array-Based (which is not bad, but would be better if it was a Wrapper)
+- This is not based on `Java Collections Framework`, `StaticList` together with `StaticListSet`, `ListContainer` and `IndexedListContainer` are now deprecated and will be removed.
+- Requires a base class to create the list to mimic reification.
+
+# Map Utilities
+
+`MapUtils` provide some methods to create maps.
+
+# Special Maps
+
+## ListHashMap
+
+A simple `HashMap` which have a `List<V>` value type and provide helper methods to insert and remove.
+
+## WeakValueHashMap
+
+An implementation of `HashMap` which have weak values.
+
+## TypedMap
+
+An `Map` with stored values and their reified types.
+
+### TempTypedMap
+
+Suppors temporary keys.
+
+### BackedTypedMap
+
+A `TypedMap` implementation backed by another map.
+
+### BackedTempTypedMap
+
+A `TempTypedMap` implementation backed by another map.
+
+### UnmodTypedMap
+
+Read-only wrapper of `TypeMap`.
+
 # Collection Views
 
 `collection.view` provides utilities to create delegated collection views and collection mapping.
