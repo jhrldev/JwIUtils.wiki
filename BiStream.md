@@ -8,7 +8,7 @@ These classes will be probably rewritten in 5.0.0.
 
 # Walkable 
 
-Rich iterator
+Rich iterator, which is used to walk from the start of a sequence to the end (normally backed by a `List`) and provide some operations such as `sort`, `distinct` and `map`.
 
 # BiStream
 
