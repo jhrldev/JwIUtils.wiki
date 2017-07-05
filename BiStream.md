@@ -4,7 +4,7 @@ Before we talk about `BiStream` I would like to say: this is not truly stream, u
 
 # Attention²
 
-These classes will be probably rewritten in 5.0.0.
+`WalkableNodeBiStream` will be probably removed in 5.0.0
 
 # Walkable 
 
@@ -32,4 +32,4 @@ Assert.assertEquals("{D=500, B=150, A=100, C=90}", collect.toString());
 
 For default implementation (`WalkableNodeBiStream`) operations are evaluated eager. For `BiJavaStream` it depends, some operations are evaluated lazily because are delegate to `Stream`, other are evaluated eager because is implemented directly in `BiJavaStream`.
 
-**Remember: Everything can change from 4.0.0 to 5.0.0, BiStream rewrite is on roadmap of 5.0.0**
+**Remember: `WalkableNodeBiStream` will be probably removed in 5.0.0**
